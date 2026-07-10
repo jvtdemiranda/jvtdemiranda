@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # João Vitor Torres
 
 ## Desenvolvedor Back-end | Python | APIs REST | Automações | n8n
