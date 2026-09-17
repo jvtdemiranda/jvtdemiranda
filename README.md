@@ -77,15 +77,9 @@ Meu objetivo é ajudar empresas e profissionais a economizar tempo, reduzir tare
 
 ## Projetos em Destaque
 
-🚀 API de Gestão de Clientes
+🚀 [Bot Financeiro para Centro Acadêmico](https://github.com/jvtdemiranda/bot-financeiro-centro-academico) — controle financeiro via Telegram com n8n e Google Sheets
 
-🚀 Sistema de Monitoramento e Alertas
-
-🚀 Automações com n8n
-
-🚀 Bots para Telegram
-
-🚀 Integrações com APIs de Terceiros
+🚀 [Vic & Jão — Chatbot WhatsApp com IA](https://github.com/jvtdemiranda/vic-e-jao-whatsapp-bot) — atendimento automatizado de restaurante via WhatsApp, com memória de conversa (n8n + Groq/LLaMA 3.3 70B)
 
 ---
 
